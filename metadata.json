@@ -1,0 +1,7 @@
+{
+  "name": "Horizon Studio v1.5",
+  "description": "The ultimate content intelligence suite. Generate viral titles, research live topics, master SEO, synthesize master thumbnails, and generate AI speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
